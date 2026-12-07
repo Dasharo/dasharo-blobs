@@ -9,7 +9,6 @@
   "software-meta": [
     {
       "product": "Realtek UEFI X64 UNDI driver",
-      "colloquial-version": "2cf84cc93e312757f275ed2df35d732c4e5927117db7a7171bcec26e411125d9",
       "summary": "Proprietary network controller UEFI driver integrated into the edk2 payload for network boot support."
     }
   ],
@@ -21,5 +20,13 @@
         "tagCreator"
       ]
     }
-  ]
+  ],
+  "payload": {
+    "file": [
+      {
+        "fs-name": "RtkUndiDxe.efi",
+        "hash": "sha-256:LPhMyT4xJ1fyde0t811zLE5ZJxF9t6cXG87CbkERJdk="
+      }
+    ]
+  }
 }
