@@ -25,9 +25,11 @@ software components and licenses is presented below.
         * Fix the board power cycling instead of rebooting issue
 * `vp2430/`
   * `me.bin` - Intel Management Engine
-    * Version: v16.50.15.1515,
+    * Version: v16.50.26.1866,
     * License: [PV Intel OBL Software License Agreement 11.2.2017][INTEL SLA]
     * Changelog:
+      * v16.50.26.1866:
+        * Update to the newest ME 16.50.26.1866
       * v16.50.12.1453-v0.1:
         * Fix the board power cycling instead of rebooting issue
   * `descriptor.bin` - Intel Flash Descriptor
@@ -47,10 +49,15 @@ software components and licenses is presented below.
         * Always program CPU features on S3 resume
         * Add support for PchPciePowerGating and PchPcieClockGating
       * 0C.02.89.30 - base unmodified Intel FSP version
-* `vp2430/`
+* `vp2440/`
   * `me.bin` - Intel Management Engine
-    * Version: v16.50.15.1515,
+    * Version: v16.50.26.1866,
     * License: [PV Intel OBL Software License Agreement 11.2.2017][INTEL SLA]
+    * Changelog:
+      * v16.50.26.1866:
+        * Update to the newest ME 16.50.26.1866
+      * v16.50.15.1515:
+        * Initial version upon board porting
   * `descriptor.bin` - Intel Flash Descriptor
     * Version: v1.0,
     * License: [PV Intel OBL Software License Agreement 11.2.2017][INTEL SLA]
@@ -69,7 +76,8 @@ software components and licenses is presented below.
     * License: [PV Intel OBL Software License Agreement 11.2.2017][INTEL SLA]
 
 Intel Management Engine and Flash Descriptor have been generated from Intel
-CSME for Alder Lake-N 16.50.12.1453v2 and 16.50.15.1515v3.1 Consumer software
+CSME for Alder Lake-N 16.50.12.1453v2, 16.50.15.1515v3.1 and 16.50.26.1866
+Consumer software
 kit using genuine components provided by Intel, subject to the [PV Intel OBL
 Software License Agreement 11.2.2017][INTEL SLA].
 
